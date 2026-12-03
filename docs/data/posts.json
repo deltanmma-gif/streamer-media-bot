@@ -1,5 +1,11 @@
 [
   {
+    "headline": "更新整理: Thank You Twitch",
+    "body": "Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/02/thank-you-twitch/",
+    "alt_text": "Twitch Blog の更新要点を整理したカード画像。タイトルは Thank You Twitch。",
+    "image_path": "assets/cards/first-3-minutes-hook.png"
+  },
+  {
     "headline": "更新整理: Season Of Give Is Here",
     "body": "Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/01/season-of-give-is-here/",
     "alt_text": "Twitch Blog の更新要点を整理したカード画像。タイトルは Season Of Give Is Here。",
@@ -9,12 +15,6 @@
     "headline": "更新整理: Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar",
     "body": "TeamYouTube の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://www.youtube.com/watch",
     "alt_text": "TeamYouTube の更新要点を整理したカード画像。タイトルは Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar。",
-    "image_path": "assets/cards/first-3-minutes-hook.png"
-  },
-  {
-    "headline": "更新整理: OBS Studio 33.0.3",
-    "body": "OBS Studio Releases の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://github.com/obsproject/obs-studio/releases/tag/33.0.3",
-    "alt_text": "OBS Studio Releases の更新要点を整理したカード画像。タイトルは OBS Studio 33.0.3。",
     "image_path": "assets/cards/first-3-minutes-hook.png"
   },
   {

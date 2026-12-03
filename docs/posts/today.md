@@ -1,24 +1,24 @@
 # 今日の投稿候補
 
-## 1. 更新整理: Season Of Give Is Here
+## 1. 更新整理: Thank You Twitch
+
+Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/02/thank-you-twitch/
+
+- ALT: Twitch Blog の更新要点を整理したカード画像。タイトルは Thank You Twitch。
+- 画像: assets/cards/first-3-minutes-hook.png
+
+## 2. 更新整理: Season Of Give Is Here
 
 Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/01/season-of-give-is-here/
 
 - ALT: Twitch Blog の更新要点を整理したカード画像。タイトルは Season Of Give Is Here。
 - 画像: assets/cards/first-3-minutes-hook.png
 
-## 2. 更新整理: Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar
+## 3. 更新整理: Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar
 
 TeamYouTube の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://www.youtube.com/watch
 
 - ALT: TeamYouTube の更新要点を整理したカード画像。タイトルは Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar。
-- 画像: assets/cards/first-3-minutes-hook.png
-
-## 3. 更新整理: OBS Studio 33.0.3
-
-OBS Studio Releases の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://github.com/obsproject/obs-studio/releases/tag/33.0.3
-
-- ALT: OBS Studio Releases の更新要点を整理したカード画像。タイトルは OBS Studio 33.0.3。
 - 画像: assets/cards/first-3-minutes-hook.png
 
 ## 4. 保存版: 初見離脱を減らす冒頭3分テンプレ
