@@ -1,5 +1,17 @@
 [
   {
+    "id": 13402,
+    "source_id": "twitch_blog",
+    "source_name": "Twitch Blog",
+    "category": "twitch",
+    "title": "Pinatas Are Live Time To Take A Swing",
+    "url": "https://blog.twitch.tv/en/2026/12/07/pinatas-are-live-time-to-take-a-swing/",
+    "published_at": "2026-12-07T22:22:45+00:00",
+    "summary": "Twitch Blog の更新ページ候補",
+    "fingerprint": "7006f8a1c6a2c9b0b2c1e2b5847cb1b40f17df65",
+    "created_at": "2026-12-08 05:42:10"
+  },
+  {
     "id": 13252,
     "source_id": "twitch_blog",
     "source_name": "Twitch Blog",

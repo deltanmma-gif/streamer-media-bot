@@ -1,24 +1,24 @@
 # 今日の投稿候補
 
-## 1. 更新整理: Winter Drops Fest 2026
+## 1. 更新整理: Pinatas Are Live Time To Take A Swing
+
+Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/07/pinatas-are-live-time-to-take-a-swing/
+
+- ALT: Twitch Blog の更新要点を整理したカード画像。タイトルは Pinatas Are Live Time To Take A Swing。
+- 画像: assets/cards/first-3-minutes-hook.png
+
+## 2. 更新整理: Winter Drops Fest 2026
 
 Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/04/winter-drops-fest-2026/
 
 - ALT: Twitch Blog の更新要点を整理したカード画像。タイトルは Winter Drops Fest 2026。
 - 画像: assets/cards/first-3-minutes-hook.png
 
-## 2. 更新整理: A New Chapter At Twitch
+## 3. 更新整理: A New Chapter At Twitch
 
 Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/03/a-new-chapter-at-twitch/
 
 - ALT: Twitch Blog の更新要点を整理したカード画像。タイトルは A New Chapter At Twitch。
-- 画像: assets/cards/first-3-minutes-hook.png
-
-## 3. 更新整理: OBS Studio 33.1.0-beta1
-
-OBS Studio Releases の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1
-
-- ALT: OBS Studio Releases の更新要点を整理したカード画像。タイトルは OBS Studio 33.1.0-beta1。
 - 画像: assets/cards/first-3-minutes-hook.png
 
 ## 4. 保存版: 初見離脱を減らす冒頭3分テンプレ
