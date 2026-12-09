@@ -1,5 +1,17 @@
 [
   {
+    "id": 13452,
+    "source_id": "twitch_blog",
+    "source_name": "Twitch Blog",
+    "category": "twitch",
+    "title": "Your 2026 Twitch Recap Is Here",
+    "url": "https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/",
+    "published_at": "2026-12-08T21:04:59+00:00",
+    "summary": "Twitch Blog の更新ページ候補",
+    "fingerprint": "759b74969816af5e3918184ec551c33083f849c9",
+    "created_at": "2026-12-09 02:42:15"
+  },
+  {
     "id": 13402,
     "source_id": "twitch_blog",
     "source_name": "Twitch Blog",
