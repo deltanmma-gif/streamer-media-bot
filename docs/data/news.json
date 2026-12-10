@@ -1,5 +1,17 @@
 [
   {
+    "id": 13502,
+    "source_id": "twitch_blog",
+    "source_name": "Twitch Blog",
+    "category": "twitch",
+    "title": "Legendary Emotes Support Streamers Collect Iconic Rewards",
+    "url": "https://blog.twitch.tv/en/2026/12/09/legendary-emotes-support-streamers-collect-iconic-rewards/",
+    "published_at": "2026-12-09T23:24:40+00:00",
+    "summary": "Twitch Blog の更新ページ候補",
+    "fingerprint": "743ff9b7aefa6d86014388d4003bdf906edfe3b0",
+    "created_at": "2026-12-10 06:54:55"
+  },
+  {
     "id": 13452,
     "source_id": "twitch_blog",
     "source_name": "Twitch Blog",
