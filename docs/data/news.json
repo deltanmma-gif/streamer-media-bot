@@ -1,5 +1,17 @@
 [
   {
+    "id": 13552,
+    "source_id": "twitch_blog",
+    "source_name": "Twitch Blog",
+    "category": "twitch",
+    "title": "Pokemon Winter Badges Winter Drops Fest",
+    "url": "https://blog.twitch.tv/en/2026/12/10/pokemon-winter-badges-winter-drops-fest/",
+    "published_at": "2026-12-11T00:00:57+00:00",
+    "summary": "Twitch Blog の更新ページ候補",
+    "fingerprint": "be94f220bc18b9284c6d8ab25a390faedbdb5ab4",
+    "created_at": "2026-12-11 08:33:17"
+  },
+  {
     "id": 13502,
     "source_id": "twitch_blog",
     "source_name": "Twitch Blog",
