@@ -1,5 +1,29 @@
 [
   {
+    "id": 13577,
+    "source_id": "youtube_teamyoutube",
+    "source_name": "TeamYouTube",
+    "category": "youtube",
+    "title": "GIFs in Comments, Ask Studio & Insights Updates, and more! #shortsroundup",
+    "url": "https://www.youtube.com/shorts/KH0TNOI772s",
+    "published_at": "2026-12-11T18:00:11+00:00",
+    "summary": "Here’s this month’s YouTube Shorts Roundup! Check out our longer RoundUp linked in this Short for more news and updates.",
+    "fingerprint": "853eb6b5cd7cbe6b7da95e8f11aa6ebcf6c27922",
+    "created_at": "2026-12-12 08:48:15"
+  },
+  {
+    "id": 13578,
+    "source_id": "youtube_teamyoutube",
+    "source_name": "TeamYouTube",
+    "category": "youtube",
+    "title": "GIFs in Comments, Ask Studio & Insights Updates, Levels in Live Streams & more | Creator Roundup",
+    "url": "https://www.youtube.com/watch",
+    "published_at": "2026-12-11T17:59:46+00:00",
+    "summary": "Catch up on all the top Creator news from the past month, including trending topics and product updates. Tune in for new episodes each month...",
+    "fingerprint": "816e1b188af387f00ab1372d40d197cb81e3a6b6",
+    "created_at": "2026-12-12 08:48:15"
+  },
+  {
     "id": 13552,
     "source_id": "twitch_blog",
     "source_name": "Twitch Blog",
