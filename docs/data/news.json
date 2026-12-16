@@ -1,5 +1,17 @@
 [
   {
+    "id": 13812,
+    "source_id": "youtube_teamyoutube",
+    "source_name": "TeamYouTube",
+    "category": "youtube",
+    "title": "YouTube for Artists Masterclass: Advertising for Artists",
+    "url": "https://www.youtube.com/watch",
+    "published_at": "2026-12-16T15:00:26+00:00",
+    "summary": "In this YouTube for Artists Masterclass, YouTube’s Global Music Account Lead, Alex Anthony, will share step-by-step guides and action-orient...",
+    "fingerprint": "947fd2a51b0f46a762beddd196eed942d89d7261",
+    "created_at": "2026-12-16 23:27:07"
+  },
+  {
     "id": 13737,
     "source_id": "twitch_blog",
     "source_name": "Twitch Blog",
@@ -130,17 +142,5 @@
     "summary": "Twitch Blog の更新ページ候補",
     "fingerprint": "111f4a086bf6ee0f898b7eacfbe6fec8a932961d",
     "created_at": "2026-12-03 18:52:25"
-  },
-  {
-    "id": 13152,
-    "source_id": "twitch_blog",
-    "source_name": "Twitch Blog",
-    "category": "twitch",
-    "title": "Season Of Give Is Here",
-    "url": "https://blog.twitch.tv/en/2026/12/01/season-of-give-is-here/",
-    "published_at": "2026-12-02T13:40:44+00:00",
-    "summary": "Twitch Blog の更新ページ候補",
-    "fingerprint": "51d778f8cca8934d6fd05ff7cb5b394b5725d261",
-    "created_at": "2026-12-02 14:27:29"
   }
 ]
