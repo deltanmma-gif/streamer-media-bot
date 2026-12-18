@@ -1,5 +1,17 @@
 [
   {
+    "id": 13912,
+    "source_id": "youtube_teamyoutube",
+    "source_name": "TeamYouTube",
+    "category": "youtube",
+    "title": "Effect Maker Tutorial: Makeup 102 with @royer.louise",
+    "url": "https://www.youtube.com/watch",
+    "published_at": "2026-12-18T15:18:35+00:00",
+    "summary": "Get started with Effect Maker at Try out the Glowy Makeup effect by ‪‪@royer.louise here: Subscribe and hit the bell to see new videos: ► Ch...",
+    "fingerprint": "1fddc9d439da6f8802fdcd8bad4583eb84fb5515",
+    "created_at": "2026-12-18 21:13:10"
+  },
+  {
     "id": 13862,
     "source_id": "youtube_teamyoutube",
     "source_name": "TeamYouTube",
@@ -129,18 +141,6 @@
     "published_at": "2026-12-04T23:35:32+00:00",
     "summary": "Twitch Blog の更新ページ候補",
     "fingerprint": "dd7670fe429485f09111798542896eff09d220aa",
-    "created_at": "2026-12-04 23:57:07"
-  },
-  {
-    "id": 13242,
-    "source_id": "obs_releases",
-    "source_name": "OBS Studio Releases",
-    "category": "obs",
-    "title": "OBS Studio 33.1.0-beta1",
-    "url": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1",
-    "published_at": "2026-12-04T19:04:23+00:00",
-    "summary": "OBS Studio 33.1.0-beta1 の更新です。変更点の詳細は公式リリースノートで確認できます。",
-    "fingerprint": "99b8990f79f1fad958509e25a923c517be205f50",
     "created_at": "2026-12-04 23:57:07"
   }
 ]

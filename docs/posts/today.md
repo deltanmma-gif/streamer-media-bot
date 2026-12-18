@@ -1,24 +1,24 @@
 # 今日の投稿候補
 
-## 1. 更新整理: How to Use “Make With AI”in Effect Maker with @varunraikar​
+## 1. 更新整理: Effect Maker Tutorial: Makeup 102 with @royer.louise
+
+TeamYouTube の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://www.youtube.com/watch
+
+- ALT: TeamYouTube の更新要点を整理したカード画像。タイトルは Effect Maker Tutorial: Makeup 102 with @royer.louise。
+- 画像: assets/cards/first-3-minutes-hook.png
+
+## 2. 更新整理: How to Use “Make With AI”in Effect Maker with @varunraikar​
 
 TeamYouTube の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://www.youtube.com/watch
 
 - ALT: TeamYouTube の更新要点を整理したカード画像。タイトルは How to Use “Make With AI”in Effect Maker with @varunraikar​。
 - 画像: assets/cards/first-3-minutes-hook.png
 
-## 2. 更新整理: YouTube for Artists Masterclass: Advertising for Artists
+## 3. 更新整理: YouTube for Artists Masterclass: Advertising for Artists
 
 TeamYouTube の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://www.youtube.com/watch
 
 - ALT: TeamYouTube の更新要点を整理したカード画像。タイトルは YouTube for Artists Masterclass: Advertising for Artists。
-- 画像: assets/cards/first-3-minutes-hook.png
-
-## 3. 更新整理: Bonus Round 2026 Is Here
-
-Twitch Blog の更新を短く整理しました。要点だけ先に確認したい人向けです。 https://blog.twitch.tv/en/2026/12/14/bonus-round-2026-is-here/
-
-- ALT: Twitch Blog の更新要点を整理したカード画像。タイトルは Bonus Round 2026 Is Here。
 - 画像: assets/cards/first-3-minutes-hook.png
 
 ## 4. 保存版: 初見離脱を減らす冒頭3分テンプレ
