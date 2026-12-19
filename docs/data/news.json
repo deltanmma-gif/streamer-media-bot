@@ -118,29 +118,5 @@
     "summary": "Twitch Blog の更新ページ候補",
     "fingerprint": "7006f8a1c6a2c9b0b2c1e2b5847cb1b40f17df65",
     "created_at": "2026-12-08 05:42:10"
-  },
-  {
-    "id": 13252,
-    "source_id": "twitch_blog",
-    "source_name": "Twitch Blog",
-    "category": "twitch",
-    "title": "Winter Drops Fest 2026",
-    "url": "https://blog.twitch.tv/en/2026/12/04/winter-drops-fest-2026/",
-    "published_at": "2026-12-04T23:35:32+00:00",
-    "summary": "Twitch Blog の更新ページ候補",
-    "fingerprint": "89df9dcbc5afe8db1582779442b61e8652b65a6a",
-    "created_at": "2026-12-04 23:57:07"
-  },
-  {
-    "id": 13253,
-    "source_id": "twitch_blog",
-    "source_name": "Twitch Blog",
-    "category": "twitch",
-    "title": "A New Chapter At Twitch",
-    "url": "https://blog.twitch.tv/en/2026/12/03/a-new-chapter-at-twitch/",
-    "published_at": "2026-12-04T23:35:32+00:00",
-    "summary": "Twitch Blog の更新ページ候補",
-    "fingerprint": "dd7670fe429485f09111798542896eff09d220aa",
-    "created_at": "2026-12-04 23:57:07"
   }
 ]
